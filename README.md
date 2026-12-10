@@ -1,112 +1,146 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="ERICK MUTETI: live pixel sky over Nairobi, full-stack engineer and bug bounty hunter" />
+<img src="assets/header.svg" width="100%" alt="ERICK MUTETI — live pixel sky over Nairobi" />
 
-<sub>☀️🌙 The sky above follows real Nairobi time and weather. It's redrawn every hour by a GitHub Action.</sub>
+<br/>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=ericx00&label=COINS%20COLLECTED&color=ffd23f&style=for-the-badge" alt="profile views" />
-<a href="https://x.com/ErickMuteti254"><img src="https://img.shields.io/badge/X-@ErickMuteti254-e8ecff?style=for-the-badge&logo=x&logoColor=white&labelColor=0b0d14" alt="X" /></a>
-<img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-5cff8a?style=for-the-badge&labelColor=0b0d14" alt="open to work" />
+**Mathematician. Engineer. Bug hunter.**<br/>
+<sub>Somewhere between a segfault and a checkmate.</sub>
 
 <br/><br/>
 
-<img src="assets/achievement.svg" width="100%" alt="Achievement unlocked: graduated, BSc Mathematics and Computer Science, Maseno University" />
+<img src="assets/achievement.svg" width="100%" alt="Achievement unlocked: BSc Mathematics and Computer Science, Maseno University" />
 
 </div>
 
-```diff
-+ [SAVE LOADED] ericx00.sav
-+ status: GRADUATED 🎓
-+ BSc Maths & Computer Science
-+ Maseno University
-! open to software & security roles
+<br/>
+
+Code and chess have the same appeal — the best move is the one nobody else sees. Sometimes that's a vulnerability hiding in production. Sometimes it's an algorithm that cuts runtime in half. Either way, I'm probably up at 2am doing it.
+
+**Maths & CS** out of Maseno. Bare-metal systems programming from **ALX**. Security instincts from years on **HackerOne** — top-10 in Kenya at one point, which is a polite way of saying I get paid to break things. Now I build full-stack apps that solve problems people actually have, in a place where "just use an existing tool" usually means it doesn't exist yet.
+
+<div align="center">
+
+<img src="assets/player.svg" width="100%" alt="Character sheet" />
+
+</div>
+
+```
+ ┌──────────────────────────────────────────────────────────┐
+ │                    L O A D O U T                         │
+ ├──────────────────────────────────────────────────────────┤
+ │                                                          │
+ │  MAIN HAND ···· Python · JavaScript · TypeScript         │
+ │  OFF HAND ····· C · C++ · Rust                           │
+ │  ARMOR ········ React · Node.js · Laravel · Tailwind     │
+ │  GRIMOIRE ····· Kali · Burp Suite · Docker               │
+ │  TOOLS ········ Linux · Bash · Git · MySQL               │
+ │  PASSIVE ······ Mathematics                 [always on]  │
+ │                                                          │
+ │  + Java · PHP · HTML/CSS · Android Studio · VS Code      │
+ │    GitHub Actions · whatever the job needs next           │
+ │                                                          │
+ └──────────────────────────────────────────────────────────┘
 ```
 
-## 🕹️ PLAYER 1
+```
+ ┌──────────────────────────────────────────────────────────┐
+ │                  W O R L D   M A P                       │
+ ├──────────────────────────────────────────────────────────┤
+ │                                                          │
+ │  [■] simple_shell ····· UNIX shell from scratch (C)      │
+ │  [■] HTTP_SERVER ······ bare-metal HTTP server (Rust)     │
+ │  [■] chama ············ community savings tracker (PHP)   │
+ │  [■] rentsync ········· rent management system (JS)       │
+ │  [■] carbonlock ······· carbon credit platform            │
+ │  [■] Landvaluation ···· property valuation tool (Python)  │
+ │  [■] Desktop_Organizer · auto-tidies your desktop (Py)    │
+ │  [■] Tic-tac-toe ······ terminal game (C++)               │
+ │  [■] yt-uploader ······ YouTube upload bot (Python)       │
+ │  [▸] lawAi ··········· AI bar exam tutor (building...)   │
+ │                                                          │
+ │  [■] CLEARED   [▸] IN PROGRESS   [ ] LOCKED              │
+ └──────────────────────────────────────────────────────────┘
+```
+
+<p align="center">
+<a href="https://github.com/ericx00/simple_shell"><code>simple_shell</code></a> ·
+<a href="https://github.com/ericx00/HTTP_SERVER"><code>HTTP_SERVER</code></a> ·
+<a href="https://github.com/ericx00/chama"><code>chama</code></a> ·
+<a href="https://github.com/ericx00/rentsync"><code>rentsync</code></a> ·
+<a href="https://github.com/ericx00/carbonlock"><code>carbonlock</code></a> ·
+<a href="https://github.com/ericx00/Landvaluation"><code>Landvaluation</code></a> ·
+<a href="https://github.com/ericx00/Desktop_Organizer"><code>Desktop_Organizer</code></a> ·
+<a href="https://github.com/ericx00/Tic-tac-toe"><code>Tic-tac-toe</code></a> ·
+<a href="https://github.com/ericx00/youtube_-video_uploader"><code>yt-uploader</code></a>
+</p>
+
+---
 
 <div align="center">
-<img src="assets/player.svg" width="100%" alt="Character sheet: full-stack dev, bug hunter, Maseno Maths + CS graduate" />
-</div>
 
-I'm a **Maths + Computer Science graduate** from Kenya who builds things end to end: web apps, automation scripts and security tooling. I hunt bugs with Burp Suite (at one point a top-10 Kenyan hunter on HackerOne), trained in low-level C and systems at **ALX**, and like solving real local problems with software.
-
-## 🎒 INVENTORY
-
-<div align="center">
-
-**⚔️ Languages**<br/>
-<img src="https://skillicons.dev/icons?i=py,js,ts,cpp,c,java,php,rust&perline=8" alt="Python, JavaScript, TypeScript, C++, C, Java, PHP, Rust" />
-
-**🛡️ Frameworks & data**<br/>
-<img src="https://skillicons.dev/icons?i=react,nodejs,laravel,html,css,tailwind,mysql,git&perline=8" alt="React, Node.js, Laravel, HTML, CSS, Tailwind, MySQL, Git" />
-
-**🔮 Security & ops**<br/>
-<img src="https://skillicons.dev/icons?i=kali,linux,bash,docker,androidstudio,vscode,github,githubactions&perline=8" alt="Kali, Linux, Bash, Docker, Android Studio, VS Code, GitHub, GitHub Actions" />
+<img src="assets/chess.svg" width="420" alt="Chess puzzle: white to move, mate in one" />
 
 </div>
 
-## 📜 QUEST LOG
+<br/>
 
-- ✅ **Graduate:** BSc Mathematics & Computer Science, Maseno University
-- ✅ **ALX Software Engineering:** C, shell, Python, DevOps
-- ✅ **Ship** [`chama`](https://github.com/ericx00/chama): finance records for community savings groups
-- 🟧 **Building** `lawAi`: an AI study buddy for Kenyan law students prepping for the bar
-- 🟧 **Hunting** bugs and writing reports on HackerOne
-- 🔓 **Next quest:** a software / security role. Let's talk!
+**White to move. Mate in 1.** Find it and we should probably work together.
 
-## 🗺️ DUNGEONS · featured repos
+<details>
+<summary><b>Answer</b></summary>
+<br/>
 
-| Repo | Loot |
-|---|---|
-| [chama](https://github.com/ericx00/chama) | Laravel record-keeping for community savings groups |
-| [rentsync](https://github.com/ericx00/rentsync) | Rent management system (JS) |
-| [carbonlock](https://github.com/ericx00/carbonlock) | Carbon-credit project |
-| [Landvaluation](https://github.com/ericx00/Landvaluation) | Land valuation in Python |
-| [youtube_-video_uploader](https://github.com/ericx00/youtube_-video_uploader) | Python upload automation |
-| [simple_shell](https://github.com/ericx00/simple_shell) | My own UNIX shell in C |
-| [HTTP_SERVER](https://github.com/ericx00/HTTP_SERVER) | Tiny HTTP server in Rust |
-| [Desktop_Organizer](https://github.com/ericx00/Desktop_Organizer) | Python script that tidies your desktop |
-| [Tic-tac-toe](https://github.com/ericx00/Tic-tac-toe) | Terminal tic-tac-toe in C++ |
+**Qxf7#** — Queen takes f7, backed by the bishop on c4. No escape squares. Scholar's Mate.
 
-## 🐍 BOSS FIGHT · contribution graph
+After 1.e4 e5 2.Bc4 Nc6 3.Qh5 Nf6?? — Black developed "naturally" and walked into the oldest trap in the book. In chess and in code: *check your assumptions before you commit.*
+
+</details>
+
+---
 
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ericx00/ericx00/output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ericx00/ericx00/output/snake-light.svg" />
-  <img alt="a snake eating my contribution graph" src="https://raw.githubusercontent.com/ericx00/ericx00/output/snake-dark.svg" width="100%" />
+  <img alt="snake eating the contribution graph" src="https://raw.githubusercontent.com/ericx00/ericx00/output/snake-dark.svg" width="100%" />
 </picture>
 </div>
 
-## ♟️ BONUS STAGE
-
-<div align="center">
-<img src="assets/chess.svg" width="420" alt="Chess puzzle: white to move, mate in one" />
-</div>
-
-**White to move, mate in 1.** Black just played a "natural" developing move… and blundered.
+---
 
 <details>
-<summary>🔓 <b>Reveal the answer</b></summary>
+<summary><b>How this page works</b></summary>
 <br/>
 
-**`Qxf7#`** 👑 The queen takes on f7, defended by the bishop on c4, and the king has nowhere to go. That's the Scholar's Mate.
+Every pixel-art visual is hand-written SVG + CSS animation, generated by [`tools/gen.py`](tools/gen.py). No raster images, no JavaScript — pure SVG that GitHub renders as an `<img>`.
+
+The sky header is live: [`sky.yml`](.github/workflows/sky.yml) runs hourly, reads Nairobi time and weather from [Open-Meteo](https://open-meteo.com), calculates the real moon phase, and redraws the scene — day, dawn, dusk, or night, with sun, moon, clouds, rain, storms, birds, and fireflies.
+
+The snake ([`snake.yml`](.github/workflows/snake.yml)) devours the contribution graph twice a day. The font is Press Start 2P, base64-embedded because pixel art deserves pixel text.
+
+Built it because I wanted a profile that felt like a game you stumbled into — not a resume you scrolled past.
 
 </details>
 
-<details>
-<summary>🛠️ <b>How this profile works</b></summary>
-<br/>
+---
 
-- All the pixel art is hand-written SVG + CSS animation, made by [`tools/gen.py`](tools/gen.py). No images or JavaScript.
-- [`sky.yml`](.github/workflows/sky.yml) runs every hour. It reads Nairobi time and the live weather ([Open-Meteo](https://open-meteo.com)) and works out the real moon phase, then redraws the header: day, dawn, dusk or night, with sun, moon, clouds, rain, storms, birds and fireflies.
-- [`snake.yml`](.github/workflows/snake.yml) turns my contribution graph into a snake game twice a day.
+```
+ ┌─────────────────────────────────────────┐
+ │                                         │
+ │          C O N T I N U E ?              │
+ │                                         │
+ │  > YES ─── hire me                      │
+ │  > NO ──── solve the puzzle first       │
+ │                                         │
+ └─────────────────────────────────────────┘
+```
 
-</details>
+<p align="center">
+<a href="https://x.com/ErickMuteti254"><b>@ErickMuteti254</b></a> · open to software & security roles
+</p>
 
 <div align="center">
 <br/>
-<img src="assets/footer.svg" width="100%" alt="Game on - thanks for playing" />
+<img src="assets/footer.svg" width="100%" alt="Game on — thanks for playing" />
 </div>
