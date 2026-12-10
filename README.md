@@ -1,89 +1,28 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="ERICK MUTETI — live pixel sky over Nairobi" />
-
-<br/>
-
-**Mathematician. Engineer. Bug hunter.**<br/>
-<sub>Somewhere between a segfault and a checkmate.</sub>
+<img src="assets/header.svg" width="100%" alt="ERICK MUTETI — live sky over Nairobi" />
 
 <br/><br/>
 
-<img src="assets/achievement.svg" width="100%" alt="Achievement unlocked: BSc Mathematics and Computer Science, Maseno University" />
+<img src="assets/status.svg" width="700" alt="Status Window — Beyonder's Record" />
 
-</div>
+<br/><br/>
 
-<br/>
+<img src="assets/abilities.svg" width="700" alt="Sealed Artifacts — skills and technologies" />
 
-Code and chess have the same appeal — the best move is the one nobody else sees. Sometimes that's a vulnerability hiding in production. Sometimes it's an algorithm that cuts runtime in half. Either way, I'm probably up at 2am doing it.
+<br/><br/>
 
-**Maths & CS** out of Maseno. Bare-metal systems programming from **ALX**. Security instincts from years on **HackerOne** — top-10 in Kenya at one point, which is a polite way of saying I get paid to break things. Now I build full-stack apps that solve problems people actually have, in a place where "just use an existing tool" usually means it doesn't exist yet.
+<img src="assets/chronicle.svg" width="700" alt="The Sequence Path — career progression" />
 
-<div align="center">
-
-<img src="assets/player.svg" width="100%" alt="Character sheet" />
-
-</div>
-
-```
- ┌──────────────────────────────────────────────────────────┐
- │                    L O A D O U T                         │
- ├──────────────────────────────────────────────────────────┤
- │                                                          │
- │  MAIN HAND ···· Python · JavaScript · TypeScript         │
- │  OFF HAND ····· C · C++ · Rust                           │
- │  ARMOR ········ React · Node.js · Laravel · Tailwind     │
- │  GRIMOIRE ····· Kali · Burp Suite · Docker               │
- │  TOOLS ········ Linux · Bash · Git · MySQL               │
- │  PASSIVE ······ Mathematics                 [always on]  │
- │                                                          │
- │  + Java · PHP · HTML/CSS · Android Studio · VS Code      │
- │    GitHub Actions · whatever the job needs next           │
- │                                                          │
- └──────────────────────────────────────────────────────────┘
-```
-
-```
- ┌──────────────────────────────────────────────────────────┐
- │                  W O R L D   M A P                       │
- ├──────────────────────────────────────────────────────────┤
- │                                                          │
- │  [■] simple_shell ····· UNIX shell from scratch (C)      │
- │  [■] HTTP_SERVER ······ bare-metal HTTP server (Rust)     │
- │  [■] chama ············ community savings tracker (PHP)   │
- │  [■] rentsync ········· rent management system (JS)       │
- │  [■] carbonlock ······· carbon credit platform            │
- │  [■] Landvaluation ···· property valuation tool (Python)  │
- │  [■] Desktop_Organizer · auto-tidies your desktop (Py)    │
- │  [■] Tic-tac-toe ······ terminal game (C++)               │
- │  [■] yt-uploader ······ YouTube upload bot (Python)       │
- │  [▸] lawAi ··········· AI bar exam tutor (building...)   │
- │                                                          │
- │  [■] CLEARED   [▸] IN PROGRESS   [ ] LOCKED              │
- └──────────────────────────────────────────────────────────┘
-```
-
-<p align="center">
-<a href="https://github.com/ericx00/simple_shell"><code>simple_shell</code></a> ·
-<a href="https://github.com/ericx00/HTTP_SERVER"><code>HTTP_SERVER</code></a> ·
-<a href="https://github.com/ericx00/chama"><code>chama</code></a> ·
-<a href="https://github.com/ericx00/rentsync"><code>rentsync</code></a> ·
-<a href="https://github.com/ericx00/carbonlock"><code>carbonlock</code></a> ·
-<a href="https://github.com/ericx00/Landvaluation"><code>Landvaluation</code></a> ·
-<a href="https://github.com/ericx00/Desktop_Organizer"><code>Desktop_Organizer</code></a> ·
-<a href="https://github.com/ericx00/Tic-tac-toe"><code>Tic-tac-toe</code></a> ·
-<a href="https://github.com/ericx00/youtube_-video_uploader"><code>yt-uploader</code></a>
-</p>
-
----
-
-<div align="center">
+<br/><br/>
 
 <img src="assets/chess.svg" width="420" alt="Chess puzzle: white to move, mate in one" />
 
 </div>
 
 <br/>
+
+<div align="center">
 
 **White to move. Mate in 1.** Find it and we should probably work together.
 
@@ -96,6 +35,8 @@ Code and chess have the same appeal — the best move is the one nobody else see
 After 1.e4 e5 2.Bc4 Nc6 3.Qh5 Nf6?? — Black developed "naturally" and walked into the oldest trap in the book. In chess and in code: *check your assumptions before you commit.*
 
 </details>
+
+</div>
 
 ---
 
@@ -113,34 +54,24 @@ After 1.e4 e5 2.Bc4 Nc6 3.Qh5 Nf6?? — Black developed "naturally" and walked i
 <summary><b>How this page works</b></summary>
 <br/>
 
-Every pixel-art visual is hand-written SVG + CSS animation, generated by [`tools/gen.py`](tools/gen.py). No raster images, no JavaScript — pure SVG that GitHub renders as an `<img>`.
+Every visual is SVG + CSS animation, generated by [`tools/gen.py`](tools/gen.py). No raster images, no JavaScript — pure SVG that GitHub renders as `<img>`.
 
-The sky header is live: [`sky.yml`](.github/workflows/sky.yml) runs hourly, reads Nairobi time and weather from [Open-Meteo](https://open-meteo.com), calculates the real moon phase, and redraws the scene — day, dawn, dusk, or night, with sun, moon, clouds, rain, storms, birds, and fireflies.
+The header is **live**: [`sky.yml`](.github/workflows/sky.yml) runs hourly, reads Nairobi time and weather from [Open-Meteo](https://open-meteo.com), calculates the real moon phase, and redraws the scene — day, dawn, dusk, or night, with sun, moon, clouds, rain, storms, and fireflies. The pixel knight and slime walk an eternal loop across the skyline.
 
 The snake ([`snake.yml`](.github/workflows/snake.yml)) devours the contribution graph twice a day. The font is Press Start 2P, base64-embedded because pixel art deserves pixel text.
 
-Built it because I wanted a profile that felt like a game you stumbled into — not a resume you scrolled past.
+Inspired by **Hollow Knight**, **Lord of the Mysteries**, and **Shadow Slave**.
 
 </details>
 
 ---
 
-```
- ┌─────────────────────────────────────────┐
- │                                         │
- │          C O N T I N U E ?              │
- │                                         │
- │  > YES ─── hire me                      │
- │  > NO ──── solve the puzzle first       │
- │                                         │
- └─────────────────────────────────────────┘
-```
-
-<p align="center">
-<a href="https://x.com/ErickMuteti254"><b>@ErickMuteti254</b></a> · open to software & security roles
-</p>
-
 <div align="center">
-<br/>
-<img src="assets/footer.svg" width="100%" alt="Game on — thanks for playing" />
+
+<a href="https://x.com/ErickMuteti254"><b>@ErickMuteti254</b></a> &nbsp;&middot;&nbsp; open to software & security roles
+
+<br/><br/>
+
+<img src="assets/footer.svg" width="700" alt="Save point reached — thanks for playing" />
+
 </div>
