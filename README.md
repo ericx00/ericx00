@@ -4,19 +4,15 @@
 
 <br/><br/>
 
-<img src="assets/status.svg" width="700" alt="Status Window — Beyonder's Record" />
+<img src="assets/status.svg" width="960" alt="Soul Archive — Beyonder's Record, skills and technologies" />
 
 <br/><br/>
 
-<img src="assets/abilities.svg" width="700" alt="Sealed Artifacts — skills and technologies" />
+<img src="assets/chronicle.svg" width="960" alt="The Sequence Path — career progression" />
 
 <br/><br/>
 
-<img src="assets/chronicle.svg" width="700" alt="The Sequence Path — career progression" />
-
-<br/><br/>
-
-<img src="assets/chess.svg" width="420" alt="Chess puzzle: white to move, mate in one" />
+<img src="assets/chess.svg" width="720" alt="Chess puzzle: white to move, mate in one" />
 
 </div>
 
@@ -72,6 +68,6 @@ Inspired by **Hollow Knight**, **Lord of the Mysteries**, and **Shadow Slave**.
 
 <br/><br/>
 
-<img src="assets/footer.svg" width="700" alt="Save point reached — thanks for playing" />
+<img src="assets/footer.svg" width="960" alt="Save point reached — thanks for playing" />
 
 </div>
